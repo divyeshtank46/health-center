@@ -7,7 +7,7 @@ import { getAnalytics } from "firebase/analytics";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-    apiKey: "AIzaSyBO8nLy7ul32mHQTwSFBRhUTOCYx7BhSTY",
+    apiKey: "Thiss is secrete",
     authDomain: "health-center-c7b0f.firebaseapp.com",
     projectId: "health-center-c7b0f",
     storageBucket: "health-center-c7b0f.firebasestorage.app",
